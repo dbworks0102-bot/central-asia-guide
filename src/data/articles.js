@@ -2946,8 +2946,8 @@ export const articles = [
       "サマルカンド 観光 食事 店",
     ],
     heroImage: "/images/uzbekistan/samarkand-restaurant-dish.jpg",
-    publishDate: "2026-07-24",
-    status: "draft",
+    publishDate: "2026-12-05",
+    status: "published",
     body: [
       {
         type: "paragraph",
