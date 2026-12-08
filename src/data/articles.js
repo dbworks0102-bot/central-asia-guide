@@ -3025,8 +3025,8 @@ export const articles = [
       "サマルカンド 甘いもの 土産",
     ],
     heroImage: "/images/uzbekistan/hero.jpg",
-    publishDate: "2026-07-24",
-    status: "draft",
+    publishDate: "2026-12-08",
+    status: "published",
     body: [
       {
         type: "paragraph",
