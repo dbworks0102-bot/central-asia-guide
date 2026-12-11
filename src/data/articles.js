@@ -3105,8 +3105,8 @@ export const articles = [
       "サマルカンド シヨブ・バザール 土産",
     ],
     heroImage: "/images/uzbekistan/samarkand-souvenir-shopping.jpg",
-    publishDate: "2026-07-24",
-    status: "draft",
+    publishDate: "2026-12-11",
+    status: "published",
     body: [
       {
         type: "paragraph",
