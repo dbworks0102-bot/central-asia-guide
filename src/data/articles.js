@@ -3200,8 +3200,8 @@ export const articles = [
       "サマルカンド 陶器 持ち帰り",
     ],
     heroImage: "/images/uzbekistan/hero.jpg",
-    publishDate: "2026-07-24",
-    status: "draft",
+    publishDate: "2026-12-15",
+    status: "published",
     body: [
       {
         type: "paragraph",
