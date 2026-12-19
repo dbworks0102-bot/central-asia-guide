@@ -3273,8 +3273,8 @@ export const articles = [
       "サマルカンド 土産 スパイス 菓子",
     ],
     heroImage: "/images/uzbekistan/samarkand-food-souvenirs.jpg",
-    publishDate: "2026-07-24",
-    status: "draft",
+    publishDate: "2026-12-19",
+    status: "published",
     body: [
       {
         type: "paragraph",
