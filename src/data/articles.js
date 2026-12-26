@@ -3448,8 +3448,8 @@ export const articles = [
       "サマルカンド ミニアチュール 土産",
     ],
     heroImage: "/images/uzbekistan/hero.jpg",
-    publishDate: "2026-07-24",
-    status: "draft",
+    publishDate: "2026-12-26",
+    status: "published",
     body: [
       {
         type: "paragraph",
